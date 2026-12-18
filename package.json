@@ -1,0 +1,16 @@
+{
+  "name": "adventurous-maxwell",
+  "version": "1.0.0",
+  "description": "**Author:** Mythrayee   **Baseline Reference:** Shunxi Xu, Thushara Abhayapala, Craig T. Jin, *\"A Unified SVD-Modal Solution for Sparse Sound Field Reconstruction with Hybrid Spherical-Linear Microphone Arrays\"*, ICASSP 2026 / arXiv:2602.03398.   **Course Evaluation:** PBL-II Project Review-2 (20 Marks Total)",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
